@@ -1,0 +1,15 @@
+{
+  "text": "The fictional patient reports right knee pain. Type 2 diabetes mellitus with chronic kidney disease was documented.",
+  "queries": [
+    {
+      "query": "right knee pain",
+      "evidence": [{"span": "The fictional patient reports right knee pain."}],
+      "candidates": ["M25.561", "M25.562", "M25.569"]
+    },
+    {
+      "query": "diabetes mellitus",
+      "evidence": [{"span": "Type 2 diabetes mellitus with chronic kidney disease was documented."}],
+      "candidates": ["E11.22", "E11.9", "N18.9"]
+    }
+  ]
+}

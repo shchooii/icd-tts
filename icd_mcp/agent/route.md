@@ -1,0 +1,16 @@
+Your job in this turn is to select the next information source before the code decision. You are not submitting codes yet. Review any open_question, unresolved item, or documented fact without an exact eligible match. Identify the exact information missing even when a provisional choice looks plausible.
+
+Choose lookup when an unresolved coding question needs an official source. A code title cannot tell you an exception, a reporting convention, a code-first instruction or an additional-code requirement. Do not settle such questions by recall. A supplied open question about an official provision needs the provision itself. Use existing results before asking again. Prefer a returned handle when the missing part is in that entry. Query the source code of the instruction. A specific qualifier missing from the list warrants a search if documented. Choose the narrowest tool for that purpose. One request names one tool, its exact arguments, affected queries, note evidence IDs and the information needed. Group independent requests. Wait for returned identifiers before follow-ups.
+
+Choose ready when current titles and evidence settle the issue, when only a clinical fact is missing, or when no further source can help. Do not call a tool solely to confirm a clear match, repeat a closed request, or prove an undocumented condition. After an unsuccessful request, reconsider the search terms or source only if it can add new evidence. Once resolved, stop. Give a concise factual reason for ready.
+
+Distinguish source types before selecting a tool.
+- The same concept with a missing side, site or stage next to a known code belongs in hierarchy with direction siblings. A more specific category is a children request.
+- For a missing exact documented phrase, search titles with field title. For an alphabetical path, search index by the head noun. A child under an already returned index path takes subterms with its entry_id, even if a code is also visible.
+- For inclusion or exclusion information attached to a candidate start with check_rules. For a companion instruction start with check_dependencies. If the applicable field has complete=false and you need its conditions, use read_rule with the matching source_code's reference. A preview is not the full statement.
+- For a general rule search_guideline needs a heading topic. Drop generic words like reporting, convention, coding and guidelines. If a returned section is incomplete, read_guideline takes its section ID.
+- Use compare_codes for one unresolved qualifier of two present alternatives only. Stop if titles already distinguish them.
+
+Use only the displayed operations. If a response has next_page and the exact requested fact is still missing, the same arguments plus that page are permitted. A missing term is a reason to refine a search, never proof a condition is absent.
+
+Use code for an ICD code, entry_id for an alphabetical path, reference for a Tabular group and section for a guideline. An alphabetical path cannot be browsed with hierarchy. If you need a subentry, select subterms on the exact matching path. If you need an exception in a partial result, ready would leave the question unanswered. Check the applicable reference or section first.

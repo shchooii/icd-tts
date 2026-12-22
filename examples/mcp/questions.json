@@ -1,0 +1,18 @@
+[
+  {
+    "doc": "synthetic",
+    "q": "Q1",
+    "concept": "right knee pain",
+    "search": "pain in right knee",
+    "quotes": ["The fictional patient reports right knee pain."],
+    "codes": ["M25.561", "M25.562", "M25.569"]
+  },
+  {
+    "doc": "synthetic",
+    "q": "Q2",
+    "concept": "diabetes mellitus",
+    "search": "diabetes mellitus",
+    "quotes": ["Type 2 diabetes mellitus with chronic kidney disease was documented."],
+    "codes": ["E11.22", "E11.9", "N18.9"]
+  }
+]

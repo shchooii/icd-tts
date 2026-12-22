@@ -1,0 +1,52 @@
+{
+  "index": {
+    "when": "A documented concept lacks an exact candidate. Use main, drug, neoplasm or external as appropriate.",
+    "returns": "Index paths, entry IDs, cross-references, code fields or table cells and direct subterm counts.",
+    "avoid": "A partial heading is not a billable code. Do not search a concept already settled by the list."
+  },
+  "subterms": {
+    "when": "A returned index entry has children and the note supplies a matching qualifier.",
+    "returns": "Direct subentries, paths, cross-references and code or table links for this entry ID.",
+    "avoid": "Never guess an entry ID. A subterm is an index refinement, not a sibling code."
+  },
+  "titles": {
+    "when": "A specific documented expression is missing. Use title for the official name or inclusion for listed inclusion terms.",
+    "returns": "Official matching text and associated IDs. The title search requires every search word.",
+    "avoid": "Use concise documented terms without wildcards. Missing clinical evidence cannot be supplied by a matching name."
+  },
+  "hierarchy": {
+    "when": "Use siblings for an attribute mismatch, children to refine a category, parents only to check a broader grouping.",
+    "returns": "Neighbor IDs and descriptions in the requested direction. Parents may be nonbillable headings.",
+    "avoid": "Do not look up parents to retrieve an alternative for the wrong side or stage."
+  },
+  "compare_codes": {
+    "when": "Two visible alternatives remain plausible. Choose the single unresolved attribute using axis.",
+    "returns": "Qualifiers extracted from the two official titles and a question to answer from the note. This is a title comparison.",
+    "avoid": "If the titles already settle it, decide directly. No extractable contrast does not imply equivalent codes."
+  },
+  "check_rules": {
+    "when": "Discover inclusion, exclusion, notes or required characters on the candidate or a parent with code alone. Use the billable candidate ID.",
+    "returns": "Tabular fields, direct or ancestor scope, source code, item counts, preview, completeness and reference IDs.",
+    "avoid": "Do not apply an ancestor rule automatically. For a coding relationship choose check_dependencies."
+  },
+  "check_dependencies": {
+    "when": "Check an additional code, code-first or code-also instruction for documented conditions, including at merge. Pass the candidate that may carry the instruction.",
+    "returns": "Code first, use additional code or code also instructions with direct and ancestor sources and handles.",
+    "avoid": "Co-occurrence does not prove a relationship. No automatic addition, and no code discovery from a rule alone."
+  },
+  "read_rule": {
+    "when": "A specific rule or dependency preview is incomplete and its exception could change a decision.",
+    "returns": "Full statements for the issued reference, with field, source code, scope and any character details.",
+    "avoid": "Use only an available reference. Skip a complete preview that answers the question."
+  },
+  "search_guideline": {
+    "when": "The question is about a reporting convention across codes. Pass only the shortest distinctive topic as keywords. Every search word must occur in one heading or one sentence. Do not paste the question.",
+    "returns": "A matching section ID, heading, page range and excerpt, or an ambiguity or no-information status.",
+    "avoid": "A tied result requires a clearer topic. Do not invent a section number."
+  },
+  "read_guideline": {
+    "when": "A located excerpt leaves an important condition or exception unresolved.",
+    "returns": "Heading, pages and complete text for that issued section ID.",
+    "avoid": "Do not request an unrelated section or treat policy text as patient evidence."
+  }
+}
