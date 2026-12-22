@@ -4,6 +4,7 @@
 
 | 목적 | 모듈 | 범위 |
 | --- | --- | --- |
+| [문서 단위 검증 v4](v4/README.md) | `icd_mcp.v4.server` | 7개 상세 도구와 통합 조회. 같은 문서의 다른 질문과 지시·배제 관계를 함께 확인한다. |
 | 코드 발견과 검토 | `icd_mcp.server` | 10개 도구. 색인, 제목, 계층에서 반환한 유효 코드를 후보에 추가할 수 있다. |
 | 후보 고정 검증 | `icd_mcp.verify.verify_server` | 7개 도구. 한 문서에 미리 묶은 질문별 후보와 인용만 사용한다. |
 | E2 근거 묶음 | `icd_mcp.verify.context_tool` | 7개 도구의 페이지와 상세 규칙을 먼저 수집하고 `verification_context` 한 개로 제공한다. |
@@ -87,6 +88,8 @@ python -m icd_mcp.verify.context_tool --assets "$FY2022" \
 - `verification_context`는 E2용이다. `query_id`를 받아 분기, 차이점, 지침과 규칙을 반환한다. [수집 코드](verify/context_tool.py)의 `prepare`는 도구별 실행 집계도 반환한다. 선조회는 호스트 호출로 집계한다.
 
 ## 기존 문서 검토 에이전트
+
+KREL Top-50 고정 후보 실험은 [v4 실행기](v4/README.md)를 사용한다.
 
 [공통 지시](agent/instructions.md), [도구 선택](agent/route.md), [도구별 설명](agent/tools.json), [판정과 병합](agent/decision.py), [재검토](agent/shortlist.py), [실행기](agent/run.py)를 사용한다. 기존 8B 환경은 [GPU 의존성](../requirements-gpu.txt)을 참조한다. 모델 경로와 출력 폴더는 서버 내부 경로로 지정한다.
 

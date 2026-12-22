@@ -4,3 +4,5 @@ jsonschema==4.26.0
 pypdf==5.9.0
 # Only the six-tool block server needs a local tokenizer.
 tokenizers==0.23.2
+# Offline paired evaluation in icd_mcp.v4.score.
+numpy==2.3.5

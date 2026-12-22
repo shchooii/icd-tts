@@ -23,8 +23,8 @@ RULES = (
 
 
 class Evidence:
-    def __init__(self, lib, rows, ledger=None):
-        self.doc = Document(lib, rows)
+    def __init__(self, lib, rows, ledger=None, *, profile="e2"):
+        self.doc = Document(lib, rows, profile=profile)
         self.api = verify_api(self.doc)
         self.lib = lib
         self.cache = {}

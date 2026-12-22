@@ -1,0 +1,37 @@
+{
+  "doc": "synthetic",
+  "pool": ["I11.0", "I10", "I50.21", "I50.22", "N18.9", "E11.9", "E10.9", "Z79.4"],
+  "panels": [["Q1", "Q2"], ["Q3", "Q4", "Q5"]],
+  "questions": [
+    {
+      "doc": "synthetic", "q": "Q1", "section": "HPI",
+      "concept": "Hypertension", "search": "Hypertension",
+      "quotes": ["The fictional patient has hypertension."],
+      "codes": ["I11.0", "I10"]
+    },
+    {
+      "doc": "synthetic", "q": "Q2", "section": "Hospital course",
+      "concept": "Acute systolic heart failure", "search": "heart failure",
+      "quotes": ["Acute systolic heart failure was evaluated."],
+      "codes": ["I50.21", "I50.22"]
+    },
+    {
+      "doc": "synthetic", "q": "Q3", "section": "PMH",
+      "concept": "Chronic kidney disease", "search": "CKD",
+      "quotes": ["Chronic kidney disease is noted."],
+      "codes": ["N18.9"]
+    },
+    {
+      "doc": "synthetic", "q": "Q4", "section": "PMH",
+      "concept": "Diabetes mellitus", "search": "Diabetes mellitus",
+      "quotes": ["Diabetes mellitus is present."],
+      "codes": ["E11.9", "E10.9"]
+    },
+    {
+      "doc": "synthetic", "q": "Q5", "section": "Hospital course",
+      "concept": "Insulin", "search": "Insulin",
+      "quotes": ["Insulin was given temporarily during this admission only."],
+      "codes": ["Z79.4"]
+    }
+  ]
+}
