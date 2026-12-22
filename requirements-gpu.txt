@@ -1,0 +1,8 @@
+# Python 3.11. Use the matching local CUDA 12.9 builds of torch and vLLM.
+torch==2.13.0+cu129
+vllm==0.30.0+cu129
+transformers==5.17.0
+xgrammar==0.2.8
+jsonschema==4.26.0
+numpy==2.3.5
+accelerate==1.16.0

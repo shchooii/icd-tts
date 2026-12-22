@@ -1,0 +1,19 @@
+[
+  {"group": "other", "findings": []},
+  {"group": "hpi", "findings": [
+    {"sources": ["s_0003"], "concept": "Nausea", "kind": "symptom", "assertion": "present", "state": "ongoing", "search": "nausea"}
+  ]},
+  {"group": "history", "findings": [
+    {"sources": ["s_0004"], "concept": "Asthma", "kind": "condition", "assertion": "present", "state": "ongoing", "search": "asthma"},
+    {"sources": ["s_0006"], "concept": "Anemia", "kind": "condition", "assertion": "absent", "state": "unclear", "search": "anemia"},
+    {"sources": ["s_0007"], "concept": "Childhood eczema", "kind": "condition", "assertion": "present", "state": "resolved", "search": "personal history of eczema"},
+    {"sources": ["s_0008"], "concept": "migraine", "kind": "condition", "assertion": "not_patient", "state": "unclear", "search": "migraine"}
+  ]},
+  {"group": "course", "findings": [
+    {"sources": ["s_0010"], "concept": "Asthma", "kind": "condition", "assertion": "present", "state": "ongoing", "search": "Asthma."}
+  ]},
+  {"group": "diagnoses", "findings": [
+    {"sources": ["s_0011"], "concept": "Asthma", "kind": "condition", "assertion": "present", "state": "ongoing", "search": "asthma"}
+  ]},
+  {"group": "medications", "findings": []}
+]

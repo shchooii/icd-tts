@@ -1,0 +1,222 @@
+{
+  "entries": {
+    "s_0001": {
+      "section_metadata": "Other",
+      "text": "Fictional example."
+    },
+    "s_0002": {
+      "section_metadata": "HPI",
+      "text": "Nausea started\novernight."
+    },
+    "s_0003": {
+      "section_metadata": "HPI",
+      "text": "Fever denied."
+    },
+    "s_0004": {
+      "section_metadata": "PMH",
+      "text": "- Asthma"
+    },
+    "s_0005": {
+      "section_metadata": "PMH",
+      "text": "- HTN"
+    },
+    "s_0006": {
+      "section_metadata": "PMH",
+      "text": "- Anemia denied"
+    },
+    "s_0007": {
+      "section_metadata": "PMH",
+      "text": "- Childhood eczema resolved"
+    },
+    "s_0008": {
+      "section_metadata": "PMH",
+      "text": "- Parent has migraine"
+    },
+    "s_0009": {
+      "section_metadata": "FH",
+      "text": "A relative has asthma."
+    },
+    "s_0010": {
+      "section_metadata": "Hospital course",
+      "text": "Asthma remained stable."
+    },
+    "s_0011": {
+      "section_metadata": "Discharge diagnoses",
+      "text": "Asthma"
+    },
+    "s_0012": {
+      "section_metadata": "Medications",
+      "text": "None"
+    }
+  },
+  "chunks": [
+    {
+      "group": "other",
+      "ids": [
+        "s_0001"
+      ]
+    },
+    {
+      "group": "hpi",
+      "ids": [
+        "s_0002",
+        "s_0003"
+      ]
+    },
+    {
+      "group": "history",
+      "ids": [
+        "s_0004",
+        "s_0005",
+        "s_0006",
+        "s_0007",
+        "s_0008"
+      ]
+    },
+    {
+      "group": "course",
+      "ids": [
+        "s_0010"
+      ]
+    },
+    {
+      "group": "diagnoses",
+      "ids": [
+        "s_0011"
+      ]
+    },
+    {
+      "group": "medications",
+      "ids": [
+        "s_0012"
+      ]
+    }
+  ],
+  "questions": {
+    "Q1": {
+      "concept": "Nausea",
+      "entity": "Nausea",
+      "verbatim": [
+        "Nausea started\novernight."
+      ],
+      "query": "Which ICD-10-CM code(s) for \"Nausea\" does the quoted evidence support?",
+      "section": "HPI",
+      "search": "nausea",
+      "old_pmh": false,
+      "sources": [
+        "s_0002"
+      ],
+      "auto": false,
+      "terms": [
+        "nausea"
+      ],
+      "rank_keys": [
+        "r1"
+      ]
+    },
+    "Q2": {
+      "concept": "Asthma",
+      "entity": "Asthma",
+      "verbatim": [
+        "- Asthma",
+        "Asthma remained stable.",
+        "Asthma"
+      ],
+      "query": "Which ICD-10-CM code(s) for \"Asthma\" does the quoted evidence support?",
+      "section": "PMH",
+      "search": "asthma",
+      "old_pmh": false,
+      "sources": [
+        "s_0004",
+        "s_0010",
+        "s_0011"
+      ],
+      "auto": false,
+      "terms": [
+        "asthma"
+      ],
+      "rank_keys": [
+        "r2"
+      ]
+    },
+    "Q3": {
+      "concept": "Childhood eczema",
+      "entity": "Childhood eczema",
+      "verbatim": [
+        "- Childhood eczema resolved"
+      ],
+      "query": "Which ICD-10-CM code(s) for \"Childhood eczema\" does the quoted evidence support?",
+      "section": "PMH",
+      "search": "personal history of eczema",
+      "old_pmh": false,
+      "sources": [
+        "s_0007"
+      ],
+      "auto": false,
+      "terms": [
+        "personal history of eczema",
+        "eczema"
+      ],
+      "rank_keys": [
+        "r3",
+        "r4"
+      ]
+    },
+    "Q4": {
+      "concept": "HTN",
+      "entity": "HTN",
+      "verbatim": [
+        "- HTN"
+      ],
+      "query": "Which ICD-10-CM code(s) for \"HTN\" does the quoted evidence support?",
+      "section": "PMH",
+      "search": "hypertension",
+      "old_pmh": false,
+      "sources": [
+        "s_0005"
+      ],
+      "auto": true,
+      "terms": [
+        "hypertension"
+      ],
+      "rank_keys": [
+        "r5"
+      ]
+    }
+  },
+  "search_keys": {
+    "nausea": "r1",
+    "asthma": "r2",
+    "personal history of eczema": "r3",
+    "eczema": "r4",
+    "hypertension": "r5"
+  },
+  "repairs": [
+    {
+      "index": 0,
+      "before": 0.0,
+      "after": 1.0,
+      "corrected": [
+        "s_0002"
+      ]
+    }
+  ],
+  "counts": {
+    "proposed": 7,
+    "hit_max": 0,
+    "evidence_checks": 5,
+    "raw_below_threshold": 1,
+    "repaired": 1,
+    "typo_copies": 0,
+    "model_questions": 3,
+    "dual": 1,
+    "filtered_absent": 1,
+    "filtered_not_patient": 1,
+    "deduplicated": 2,
+    "state_conflicts": 0,
+    "extra_sources_beyond_three": 0,
+    "auto_attempts": 1,
+    "appended": 1,
+    "questions": 4
+  }
+}
