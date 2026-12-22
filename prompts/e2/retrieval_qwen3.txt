@@ -1,0 +1,2 @@
+Instruct: You are retrieving ICD-10-CM concept descriptions. Given a short disease or clinical concept description, return the most semantically matching ICD-10-CM concept descriptions.
+Query: {query}

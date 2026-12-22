@@ -1,0 +1,74 @@
+{
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "__ENTRY_IDS__"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 3
+          },
+          "concept": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "condition",
+              "symptom",
+              "status",
+              "medication"
+            ]
+          },
+          "assertion": {
+            "type": "string",
+            "enum": [
+              "present",
+              "suspected",
+              "absent",
+              "not_patient"
+            ]
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "ongoing",
+              "resolved",
+              "device_or_postprocedure",
+              "unclear"
+            ]
+          },
+          "search": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "sources",
+          "concept",
+          "kind",
+          "assertion",
+          "state",
+          "search"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 60
+    }
+  },
+  "required": [
+    "findings"
+  ],
+  "additionalProperties": false
+}
